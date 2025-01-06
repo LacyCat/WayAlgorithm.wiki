@@ -1,7 +1,7 @@
 # WayAlgorithm
 WayAlgorithm은 시작점으로부터 끝점까지 가는 가장 짧은 경로를 A* 알고리즘으로 탐색해 보여주는 플러그인입니다
 ## Language
-[English](https://github.com/LacyCat/WayAlgorithm/tree/master/docs/EN_US-README.md)
+[English](https://github.com/LacyCat/WayAlgorithm/wiki/EN_US%E2%80%90README)
 ___
 ## Install
 설치하는 법은 간단합니다.

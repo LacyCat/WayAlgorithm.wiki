@@ -3,7 +3,7 @@
 WayAlgorithm is a plugin that uses the A* algorithm to find and display the shortest path from a starting point to an endpoint.
 
 ## Language
-[Main](https://github.com/LacyCat/WayAlgorithm/tree/master/README.md)
+[Main](https://github.com/LacyCat/WayAlgorithm/wiki/README)
 ___
 
 ## Install
